@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "city": "Makassar, Sulawesi Selatan, Indonesia",
+    "coordinateSource": "OpenStreetMap Nominatim (nominatim.openstreetmap.org)",
+    "fetchedAt": "2026-12-17",
+    "notes": "Koordinat diambil dari hasil pencarian OpenStreetMap Nominatim untuk titik-titik logistik dan landmark utama Kota Makassar."
+  },
+  "locations": [
+    {
+      "id": "pantai-losari",
+      "name": "Pantai Losari",
+      "shortName": "Losari",
+      "category": "Landmark & Pusat Kota",
+      "address": "Anjungan Pantai Losari, Maloku, Ujung Pandang, Makassar",
+      "lat": -5.14338,
+      "lng": 119.4075647,
+      "osmRef": "way/819177391",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "benteng-rotterdam",
+      "name": "Benteng Rotterdam",
+      "shortName": "Rotterdam",
+      "category": "Landmark & Pusat Kota",
+      "address": "Jl. Ujung Pandang, Bulogading, Ujung Pandang, Makassar",
+      "lat": -5.1338856,
+      "lng": 119.4055156,
+      "osmRef": "way/195837380",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "pelabuhan-soekarno-hatta",
+      "name": "Pelabuhan Soekarno-Hatta",
+      "shortName": "Pelabuhan S-H",
+      "category": "Logistik & Pelabuhan",
+      "address": "Jl. Nusantara Baru, Butung, Wajo, Makassar",
+      "lat": -5.1230786,
+      "lng": 119.40908,
+      "osmRef": "node/14459997634",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "pelabuhan-paotere",
+      "name": "Pelabuhan Paotere",
+      "shortName": "Paotere",
+      "category": "Logistik & Pelabuhan",
+      "address": "Gusung, Ujung Tanah, Makassar",
+      "lat": -5.1096962,
+      "lng": 119.4210932,
+      "osmRef": "way/907371755",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "pasar-sentral",
+      "name": "Pasar Sentral Makassar",
+      "shortName": "Pasar Sentral",
+      "category": "Pusat Niaga",
+      "address": "Jl. Agus Salim, Ende, Wajo, Makassar",
+      "lat": -5.1289467,
+      "lng": 119.4151115,
+      "osmRef": "node/9831995245",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "lapangan-karebosi",
+      "name": "Lapangan Karebosi",
+      "shortName": "Karebosi",
+      "category": "Landmark & Pusat Kota",
+      "address": "Baru, Ujung Pandang, Makassar",
+      "lat": -5.1347706,
+      "lng": 119.4122162,
+      "osmRef": "way/818993772",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "trans-studio-mall",
+      "name": "Trans Studio Mall Makassar",
+      "shortName": "TSM Makassar",
+      "category": "Pusat Niaga",
+      "address": "Maccini Sombala, Tamalate, Makassar",
+      "lat": -5.1588529,
+      "lng": 119.3940745,
+      "osmRef": "way/1507151692",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "panakkukang",
+      "name": "Mall Panakkukang",
+      "shortName": "Panakkukang",
+      "category": "Pusat Niaga",
+      "address": "Jl. Boulevard, Masale, Panakkukang, Makassar",
+      "lat": -5.1570937,
+      "lng": 119.4463927,
+      "osmRef": "way/895008131",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "nipah-mall",
+      "name": "Nipah Mall",
+      "shortName": "Nipah Mall",
+      "category": "Pusat Niaga",
+      "address": "Jl. Urip Sumohardjo, Panaikang, Panakkukang, Makassar",
+      "lat": -5.1386469,
+      "lng": 119.4502319,
+      "osmRef": "way/844540279",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "uin-alauddin",
+      "name": "Kampus UIN Alauddin",
+      "shortName": "UIN Alauddin",
+      "category": "Pendidikan & Layanan",
+      "address": "Jl. Sultan Alauddin, Mangasa, Tamalate, Makassar",
+      "lat": -5.1759858,
+      "lng": 119.4338373,
+      "osmRef": "way/761783401",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "terminal-mallengkeri",
+      "name": "Terminal Mallengkeri",
+      "shortName": "Mallengkeri",
+      "category": "Hub Transportasi",
+      "address": "Jl. Mallengkeri, Mangasa, Tamalate, Makassar",
+      "lat": -5.1880514,
+      "lng": 119.4402222,
+      "osmRef": "node/1973445702",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "universitas-hasanuddin",
+      "name": "Universitas Hasanuddin",
+      "shortName": "UNHAS",
+      "category": "Pendidikan & Layanan",
+      "address": "Jl. Perintis Kemerdekaan, Tamalanrea Indah, Makassar",
+      "lat": -5.1325657,
+      "lng": 119.4884552,
+      "osmRef": "way/1507151796",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "terminal-daya",
+      "name": "Terminal Regional Daya",
+      "shortName": "Terminal Daya",
+      "category": "Hub Transportasi",
+      "address": "Jl. Kapasa Raya, Daya, Biringkanaya, Makassar",
+      "lat": -5.1102236,
+      "lng": 119.5080352,
+      "osmRef": "way/407491811",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "stasiun-mandai",
+      "name": "Stasiun Mandai",
+      "shortName": "Stasiun Mandai",
+      "category": "Hub Transportasi",
+      "address": "Takkalasi, Marusu, Maros (Koridor Utara Makassar)",
+      "lat": -5.05102,
+      "lng": 119.528187,
+      "osmRef": "way/1203531897",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    },
+    {
+      "id": "bandara-hasanuddin",
+      "name": "Bandara Sultan Hasanuddin",
+      "shortName": "Bandara SHIAM",
+      "category": "Hub Transportasi",
+      "address": "Jl. Akses Bandara Sultan Hasanuddin, Mandai, Maros",
+      "lat": -5.0766649,
+      "lng": 119.5522423,
+      "osmRef": "relation/8317866",
+      "source": "OpenStreetMap Nominatim",
+      "isManual": false
+    }
+  ]
+}
